@@ -1,3 +1,5 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:6647c2359914bcb96aa88cb96acf4c46eac5b9b357c43339887187d018de84ef
-size 438
+# TASPRO Experimental Image Dataset
+
+This directory contains synchronized and rectified left and right stereo image sequences acquired using a ZED 2i stereo camera at the Testbed for Autonomous Space Proximity and Rendezvous Operations (TASPRO) experimental facility.
+
+The images provide experimental visual observations of a tumbling space-object model for evaluating stereo-vision-based reconstruction and motion estimation methods.
