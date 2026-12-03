@@ -1,3 +1,6 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:b8e50728de84ad4bfe4b37ded40ab6f7f9583193c9618ece02b17f038c845a15
-size 318
+# Blender Image Dataset
+
+This directory contains synchronized and rectified left and right stereo image sequences generated from a virtual Blender scene of a tumbling space-object model.
+
+The images provide simulated visual observations for evaluating stereo-vision-based reconstruction and motion estimation methods.
+
