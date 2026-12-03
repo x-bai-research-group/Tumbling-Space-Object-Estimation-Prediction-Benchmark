@@ -1,2 +1,4 @@
-images/Blender/** filter=lfs diff=lfs merge=lfs -text
-images/TASPRO/** filter=lfs diff=lfs merge=lfs -text
+images/Blender/left/** filter=lfs diff=lfs merge=lfs -text
+images/Blender/right/** filter=lfs diff=lfs merge=lfs -text
+images/TASPRO/left/** filter=lfs diff=lfs merge=lfs -text
+images/TASPRO/right/** filter=lfs diff=lfs merge=lfs -text
