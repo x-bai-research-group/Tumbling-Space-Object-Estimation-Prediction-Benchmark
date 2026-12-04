@@ -35,7 +35,7 @@ The following reference frames are used throughout the dataset:
 |:------|:------------------------------------------------------------------------------------------------------------------------|
 | `I`   | Arbitrary inertial frame (UR3e base frame in the experiment)                                                            |
 | `B`   | Principal axes body frame of the target, located at its center of mass (UR3e Tool Center Point frame in the experiment) |
-| `Cm`  | Camera frame of the left stereo camera, located its center of projection                                                |
+| `Cm`  | Camera frame of the left stereo camera, located at its center of projection                                             |
 
 ## Dataset Variables
 
