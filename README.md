@@ -32,10 +32,10 @@ The dataset is intended to support the development and evaluation of methods for
 The following reference frames are used throughout the dataset:
 
 | Frame | Description                                                                                                             |
-|:---|:------------------------------------------------------------------------------------------------------------------------|
-| `I` | Arbitrary inertial frame (UR3e base frame in the experiment)                                                            |
-| `B` | Principal axes body frame of the target, located at its center of mass (UR3e Tool Center Point frame in the experiment) |
-| `C` | Camera frame of the left stereo camera, located its center of projection                                                |
+|:------|:------------------------------------------------------------------------------------------------------------------------|
+| `I`   | Arbitrary inertial frame (UR3e base frame in the experiment)                                                            |
+| `B`   | Principal axes body frame of the target, located at its center of mass (UR3e Tool Center Point frame in the experiment) |
+| `Cm`  | Camera frame of the left stereo camera, located its center of projection                                                |
 
 ## Dataset Variables
 
@@ -45,22 +45,22 @@ The repository provides two `.npz` files containing the tumbling motion data and
 
 This file contains the rigid-body inertia parameters, initial conditions, ground-truth tumbling motion, and the attitude data achieved by the UR3e robotic manipulator.
 
-| Variable        | Description                                                                                                                                        | Unit  |
-|:----------------|:---------------------------------------------------------------------------------------------------------------------------------------------------|:------|
-| `I_trg`         | Diagonal inertia tensor in principal axes coordinates, parameterized by inertia ratios                                                             |       |
-| `k1`            | First logarithmic inertia ratio, \( \ln(I_1/I_2) \)                                                                                                     |       |
-| `k2`            | Second logarithmic inertia ratio, \( \ln(I_2/I_3) \)                                                                                                        |       |
-| `w_BI_B_init`   | Initial angular velocity of B relative to I, expressed in B                                                                                        | rad/s |
-| `q_B__I_init`   | Initial attitude quaternion of B relative to I                                                                                                     |       |
-| `n_tStep_est`   | Number of time steps in the estimation window                                                                                                      |       |
-| `tSpan_est`     | Time instances within the estimation window                                                                                                        | s     |
-| `rho_0_I_truth` | True position of B relative to I, expressed in I                                                                                                   | m     |
-| `w_BI_B_truth`  | Ground-truth angular velocity vectors of B relative to I, expressed in B, at the respective time instances                                         | rad/s |
-| `q_B__I_truth`  | Ground-truth attitude quaternions of B relative to I at the respective time instances                                                              |       |
-| `C_B__I_truth`  | Corresponding ground-truth direction cosine matrices (DCMs) of B relative to I                                                                     |       |
-| `rho_0_I_ur`    | Position of B (UR3e TCP frame) relative to I (UR3e base frame), expressed in I, achieved by UR3e at the respective time instances                  | m     |
-| `q_B__I_ur`     | Attitude quaternions of B (UR3e TCP frame) relative to I (UR3e base frame), achieved by UR3e at the respective time instances achieved by the UR3e |       |
-| `C_B__I_ur`     | Corresponding DCMs of the UR3e-achieved attitude quaternions                                                                                       |       |
+| Variable        | Description                                                                                                                       | Unit  |
+|:----------------|:----------------------------------------------------------------------------------------------------------------------------------|:------|
+| `I_trg`         | Diagonal inertia tensor in principal axes coordinates, parameterized by inertia ratios                                            |       |
+| `k1`            | First logarithmic inertia ratio, \( \ln(I_1/I_2) \)                                                                               |       |
+| `k2`            | Second logarithmic inertia ratio, \( \ln(I_2/I_3) \)                                                                              |       |
+| `w_BI_B_init`   | Initial angular velocity of B relative to I, expressed in B                                                                       | rad/s |
+| `q_B__I_init`   | Initial attitude quaternion of B relative to I                                                                                    |       |
+| `n_tStep_est`   | Number of time steps in the estimation window                                                                                     |       |
+| `tSpan_est`     | Time instances within the estimation window                                                                                       | s     |
+| `rho_0_I_truth` | True position of B relative to I, expressed in I                                                                                  | m     |
+| `w_BI_B_truth`  | Ground-truth angular velocity vectors of B relative to I, expressed in B, at the respective time instances                        | rad/s |
+| `q_B__I_truth`  | Ground-truth attitude quaternions of B relative to I at the respective time instances                                             |       |
+| `C_B__I_truth`  | Corresponding ground-truth direction cosine matrices (DCMs) of B relative to I                                                    |       |
+| `rho_0_I_ur`    | Position of B (UR3e TCP frame) relative to I (UR3e base frame), expressed in I, achieved by UR3e at the respective time instances | m     |
+| `q_B__I_ur`     | Attitude quaternions of B (UR3e TCP frame) relative to I (UR3e base frame), achieved by UR3e at the respective time instances     |       |
+| `C_B__I_ur`     | Corresponding DCMs of the UR3e-achieved attitude quaternions                                                                      |       |
 
 ### 2. `data_camera_parameters.npz`
 
