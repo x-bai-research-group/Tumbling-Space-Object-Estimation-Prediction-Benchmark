@@ -98,9 +98,10 @@ git clone https://github.com/x-bai-research-group/Tumbling-Space-Object-Estimati
 cd Tumbling-Space-Object-Estimation-Prediction-Benchmark
 ```
 
+
 ### 2. Clone individual datasets or files
 
-If you only need a particular dataset or file, you can use Git sparse checkout to retrieve only the required content.
+If you only need specific components of the repository, you can use Git sparse checkout to retrieve the required content without checking out the entire repository.
 
 First, initialize a sparse checkout:
 
@@ -109,43 +110,37 @@ git clone --filter=blob:none --sparse https://github.com/x-bai-research-group/Tu
 cd Tumbling-Space-Object-Estimation-Prediction-Benchmark
 ```
 
-Then, select the desired folder or file.
+By default, the root-level files are checked out, including `data_tumbling_motion.npz`, `data_camera_parameters.npz`, `load_data.py`, and `README.md`. The image datasets are not checked out by default.
+
+To retrieve a specific image dataset, use:
 
 **Blender image dataset:**
-
 ```bash
-git sparse-checkout set images/Blender
+git sparse-checkout add images/Blender
 ```
 
-**TASPRO image dataset:**
-
+**TASPRO experimental image dataset:**
 ```bash
-git sparse-checkout set images/TASPRO
+git sparse-checkout add images/TASPRO
 ```
 
-**Tumbling motion data:**
+To retrieve both image datasets:
 
 ```bash
-git sparse-checkout set data_tumbling_motion.npz
+git sparse-checkout add images/Blender images/TASPRO
 ```
 
-**Camera parameters:**
+[//]: # (If you only need specific root-level files instead of the default root-level contents, use non-cone mode. For example, to retrieve only the README and tumbling motion data:)
 
-```bash
-git sparse-checkout set data_camera_parameters.npz
-```
+[//]: # ()
+[//]: # (```bash)
 
-**Python loading script:**
+[//]: # (git sparse-checkout set --no-cone -- README.md data_tumbling_motion.npz)
 
-```bash
-git sparse-checkout set load_data.py
-```
+[//]: # (```)
 
-To retrieve multiple components in the same checkout, specify all their paths together. For example:
-
-```bash
-git sparse-checkout set data_tumbling_motion.npz data_camera_parameters.npz load_data.py
-```
+[//]: # ()
+[//]: # (Replace the paths with the files or directories you wish to retrieve.)
 
 ### 3. Requirements
 
